@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "ControlEscolar2.Api\\ControlEscolar2.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ControlEscolar2.Web\\ControlEscolar2.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
